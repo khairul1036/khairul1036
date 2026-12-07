@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" role="img" aria-label="ExDeX: Projects, tasks, role-based access, attendance, payroll and employee KPI analytics in one central platform.">
+<title>ExDeX: Projects, tasks, role-based access, attendance, payroll and employee KPI analytics in one central platform.</title>
+<defs>
+  <linearGradient id="jpro-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0A0E1A"/><stop offset="1" stop-color="#0F172A"/>
+  </linearGradient>
+  <linearGradient id="jpro-border" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#A78BFA" stop-opacity=".35"/>
+    <stop offset="1" stop-color="#F472B6" stop-opacity=".55"/>
+  </linearGradient>
+  <linearGradient id="jpro-text" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0;0 0" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <pattern id="jpro-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+  </pattern>
+  <clipPath id="jpro-clip"><rect width="600" height="400" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#jpro-clip)"><rect width="600" height="400" fill="url(#jpro-bg)"/><rect width="600" height="400" fill="url(#jpro-grid)"/>
+  <rect width="600" height="214" fill="#A78BFA" fill-opacity=".05"/>
+  <circle cx="520" cy="20" r="140" fill="#A78BFA" opacity=".10"/>
+</g>
+<rect x=".5" y=".5" width="599" height="399" rx="20" fill="none" stroke="url(#jpro-border)"/>
+<!-- window -->
+<rect x="28" y="24" width="544" height="176" rx="12" fill="#0A0E1A" stroke="#1F2A44"/>
+<rect x="28" y="24" width="544" height="26" rx="12" fill="#111827"/>
+<rect x="28" y="40" width="544" height="10" fill="#111827"/>
+<circle cx="44" cy="37" r="4" fill="#FF5F57"/><circle cx="58" cy="37" r="4" fill="#FEBC2E"/><circle cx="72" cy="37" r="4" fill="#28C840"/>
+<g><rect x="44" y="60" width="164" height="130" rx="8" fill="#111827"/><text x="54" y="77" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9" fill="#94A3B8" letter-spacing="1">TO DO</text><rect x="52" y="86" width="148" height="40" rx="6" fill="#0A0E1A" stroke="#1F2A44"/><rect x="62" y="98" width="90" height="6" rx="3" fill="#E2E8F0" fill-opacity=".35"/><rect x="62" y="110" width="50" height="6" rx="3" fill="#94A3B8" fill-opacity=".5"/><circle cx="184" cy="106" r="7" fill="#22D3EE" fill-opacity=".7"/><rect x="52" y="134" width="148" height="40" rx="6" fill="#0A0E1A" stroke="#1F2A44"/><rect x="62" y="146" width="70" height="6" rx="3" fill="#E2E8F0" fill-opacity=".35"/><rect x="62" y="158" width="50" height="6" rx="3" fill="#94A3B8" fill-opacity=".5"/><circle cx="184" cy="154" r="7" fill="#F472B6" fill-opacity=".7"/><rect x="220" y="60" width="164" height="130" rx="8" fill="#111827"/><text x="230" y="77" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9" fill="#A78BFA" letter-spacing="1">IN PROGRESS</text><rect x="228" y="86" width="148" height="40" rx="6" fill="#0A0E1A" stroke="#1F2A44"/><rect x="238" y="98" width="90" height="6" rx="3" fill="#E2E8F0" fill-opacity=".35"/><rect x="238" y="110" width="50" height="6" rx="3" fill="#A78BFA" fill-opacity=".5"/><circle cx="360" cy="106" r="7" fill="#F472B6" fill-opacity=".7"/><rect x="396" y="60" width="164" height="130" rx="8" fill="#111827"/><text x="406" y="77" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9" fill="#34D399" letter-spacing="1">DONE</text><rect x="404" y="86" width="148" height="40" rx="6" fill="#0A0E1A" stroke="#1F2A44"/><rect x="414" y="98" width="90" height="6" rx="3" fill="#E2E8F0" fill-opacity=".35"/><rect x="414" y="110" width="50" height="6" rx="3" fill="#34D399" fill-opacity=".5"/><circle cx="536" cy="106" r="7" fill="#FBBF24" fill-opacity=".7"/><rect x="404" y="134" width="148" height="40" rx="6" fill="#0A0E1A" stroke="#1F2A44"/><rect x="414" y="146" width="70" height="6" rx="3" fill="#E2E8F0" fill-opacity=".35"/><rect x="414" y="158" width="50" height="6" rx="3" fill="#34D399" fill-opacity=".5"/><circle cx="536" cy="154" r="7" fill="#22D3EE" fill-opacity=".7"/><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;176 0;176 0;0 0" keyTimes="0;.2;.45;.9;1" dur="5s" repeatCount="indefinite"/><rect x="228" y="134" width="148" height="40" rx="6" fill="#A78BFA" fill-opacity=".15" stroke="#A78BFA" stroke-opacity=".7"/><rect x="238" y="146" width="80" height="6" rx="3" fill="#E2E8F0" fill-opacity=".5"/><rect x="238" y="158" width="50" height="6" rx="3" fill="#A78BFA" fill-opacity=".7"/><circle cx="360" cy="154" r="7" fill="#34D399" fill-opacity=".8"/></g></g>
+<rect x="28" y="222" width="212" height="22" rx="11" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".5"/>
+<text x="39" y="237" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11" fill="#A78BFA" letter-spacing="1">TEAM &amp; PROJECT MANAGEMENT</text>
+<text x="28" y="278" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="800" fill="#E2E8F0">ExDeX</text>
+<text x="28" y="306" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#94A3B8">Projects, tasks, role-based access, attendance, payroll</text>
+<text x="28" y="326" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#94A3B8">and employee KPI analytics in one central platform.</text>
+<g><rect x="28" y="344" width="76" height="28" rx="14.0" fill="#A78BFA" fill-opacity=".07" stroke="#A78BFA" stroke-opacity=".3"/><text x="66.2" y="362.3" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#94A3B8">Next.js</text></g><g><rect x="112.4" y="344" width="98" height="28" rx="14.0" fill="#A78BFA" fill-opacity=".07" stroke="#A78BFA" stroke-opacity=".3"/><text x="161.4" y="362.3" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#94A3B8">TypeScript</text></g><g><rect x="218.4" y="344" width="76" height="28" rx="14.0" fill="#A78BFA" fill-opacity=".07" stroke="#A78BFA" stroke-opacity=".3"/><text x="256.6" y="362.3" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#94A3B8">Node.js</text></g><g><rect x="302.8" y="344" width="76" height="28" rx="14.0" fill="#A78BFA" fill-opacity=".07" stroke="#A78BFA" stroke-opacity=".3"/><text x="341.0" y="362.3" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#94A3B8">MongoDB</text></g><g><rect x="387.20000000000005" y="344" width="120" height="28" rx="14.0" fill="#A78BFA" fill-opacity=".07" stroke="#A78BFA" stroke-opacity=".3"/><text x="447.0" y="362.3" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#94A3B8">Redux Toolkit</text></g>
+</svg>

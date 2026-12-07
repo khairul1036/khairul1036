@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Khairul Islam - Software Engineer and Full-Stack Developer, AI and ML R&amp;D, Dhaka, Bangladesh">
+<title>Khairul Islam - Software Engineer and Full-Stack Developer, AI and ML R&amp;D, Dhaka, Bangladesh</title>
+<defs>
+  <linearGradient id="h-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0A0E1A"/><stop offset="1" stop-color="#0F172A"/>
+  </linearGradient>
+  <linearGradient id="h-border" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#A78BFA" stop-opacity=".35"/>
+    <stop offset="1" stop-color="#F472B6" stop-opacity=".55"/>
+  </linearGradient>
+  <linearGradient id="h-text" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0;0 0" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <pattern id="h-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+  </pattern>
+  <clipPath id="h-clip"><rect width="1200" height="440" rx="20"/></clipPath>
+
+  <filter id="h-blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+</defs>
+<g clip-path="url(#h-clip)">
+  <rect width="1200" height="440" fill="url(#h-bg)"/><rect width="1200" height="440" fill="url(#h-grid)"/>
+  <g filter="url(#h-blur)" opacity=".55">
+    <circle cx="180" cy="80" r="170" fill="#22D3EE" opacity=".35"><animate attributeName="cx" values="180;360;180" dur="16s" repeatCount="indefinite"/></circle>
+    <circle cx="640" cy="420" r="190" fill="#A78BFA" opacity=".35"><animate attributeName="cx" values="640;460;640" dur="18s" repeatCount="indefinite"/></circle>
+    <circle cx="1050" cy="60" r="160" fill="#F472B6" opacity=".25"><animate attributeName="cy" values="60;160;60" dur="14s" repeatCount="indefinite"/></circle>
+  </g>
+  <rect y="0" width="1200" height="2" fill="#22D3EE" opacity=".5">
+    <animate attributeName="y" values="0;440;0" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".0;.35;.0" dur="9s" repeatCount="indefinite"/>
+  </rect>
+</g>
+<rect x=".5" y=".5" width="1199" height="439" rx="20" fill="none" stroke="url(#h-border)"/>
+<g>
+  <rect x="64" y="56" width="300" height="32" rx="16" fill="#34D399" fill-opacity=".08" stroke="#34D399" stroke-opacity=".35"/>
+  <circle cx="84" cy="72" r="5" fill="#34D399"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="98" y="77" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" fill="#34D399" letter-spacing="1">DHAKA, BANGLADESH · GMT+6</text>
+</g>
+<text x="64" y="142" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="18" fill="#94A3B8">&gt; hello, world. I'm<tspan fill="#22D3EE"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/> _</tspan></text>
+<text x="60" y="220" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="78" fill="url(#h-text)" letter-spacing="-1">Khairul Islam</text>
+<text x="64" y="268" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="27" fill="#E2E8F0">Software Engineer <tspan fill="#64748B">·</tspan> Full-Stack Developer</text>
+<text x="64" y="308" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#94A3B8"><tspan fill="#A78BFA" font-weight="600">AI &amp; ML R&amp;D</tspan>   ·   SaaS   ·   E-commerce   ·   Wix Apps &amp; Plugins</text>
+<g><rect x="64" y="352" width="85" height="32" rx="16.0" fill="#22D3EE" fill-opacity=".16" stroke="#22D3EE" stroke-opacity=".7"/><text x="106.4" y="373.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#E2E8F0">Next.js</text></g><g><rect x="158.8" y="352" width="110" height="32" rx="16.0" fill="#A78BFA" fill-opacity=".16" stroke="#A78BFA" stroke-opacity=".7"/><text x="213.8" y="373.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#E2E8F0">TypeScript</text></g><g><rect x="278.8" y="352" width="85" height="32" rx="16.0" fill="#34D399" fill-opacity=".16" stroke="#34D399" stroke-opacity=".7"/><text x="321.2" y="373.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#E2E8F0">Node.js</text></g><g><rect x="373.6" y="352" width="85" height="32" rx="16.0" fill="#34D399" fill-opacity=".16" stroke="#34D399" stroke-opacity=".7"/><text x="416.0" y="373.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#E2E8F0">MongoDB</text></g><g><rect x="468.40000000000003" y="352" width="93" height="32" rx="16.0" fill="#F472B6" fill-opacity=".16" stroke="#F472B6" stroke-opacity=".7"/><text x="515.0" y="373.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#E2E8F0">Wix Velo</text></g><g><rect x="571.6" y="352" width="51" height="32" rx="16.0" fill="#FBBF24" fill-opacity=".16" stroke="#FBBF24" stroke-opacity=".7"/><text x="597.2" y="373.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14" fill="#E2E8F0">AWS</text></g>
+
+  <g transform="translate(985 215)">
+    <circle r="170" fill="none" stroke="#A78BFA" stroke-opacity=".18" stroke-dasharray="2 8"/>
+    <circle r="122" fill="none" stroke="#22D3EE" stroke-opacity=".22"/>
+    <circle r="74" fill="none" stroke="#F472B6" stroke-opacity=".25" stroke-dasharray="6 6"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+      <circle cx="170" cy="0" r="7" fill="#A78BFA"/><circle cx="-170" cy="0" r="4" fill="#A78BFA" opacity=".6"/>
+      <circle cx="0" cy="170" r="5" fill="#FBBF24"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+      <circle cx="122" cy="0" r="6" fill="#22D3EE"/><circle cx="-86" cy="86" r="4" fill="#34D399"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+      <circle cx="74" cy="0" r="5" fill="#F472B6"/>
+    </g>
+    <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="#0A0E1A" stroke="url(#h-text)" stroke-width="2.5"/>
+    <text y="13" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="36" fill="url(#h-text)">KI</text>
+  </g>
+  <g font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="14">
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite"/>
+      <rect x="800" y="58" width="98" height="30" rx="8" fill="#111827" stroke="#22D3EE" stroke-opacity=".4"/>
+      <text x="849" y="78" text-anchor="middle" fill="#22D3EE">&lt;ui /&gt;</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 8;0 0" dur="6s" repeatCount="indefinite"/>
+      <rect x="1060" y="60" width="106" height="30" rx="8" fill="#111827" stroke="#34D399" stroke-opacity=".4"/>
+      <text x="1113" y="80" text-anchor="middle" fill="#34D399">api.get()</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="7s" repeatCount="indefinite"/>
+      <rect x="790" y="340" width="110" height="30" rx="8" fill="#111827" stroke="#F472B6" stroke-opacity=".4"/>
+      <text x="845" y="360" text-anchor="middle" fill="#F472B6">$w.onReady</text></g>
+    <g><animateTransform attributeName="transform" type="translate" values="0 0;0 7;0 0" dur="5.5s" repeatCount="indefinite"/>
+      <rect x="1050" y="350" width="116" height="30" rx="8" fill="#111827" stroke="#FBBF24" stroke-opacity=".4"/>
+      <text x="1108" y="370" text-anchor="middle" fill="#FBBF24">model.fit()</text></g>
+  </g>
+
+</svg>

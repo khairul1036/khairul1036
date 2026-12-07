@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Let's build something real. Contact: khairul4102.bd@gmail.com">
+<title>Let's build something real. Contact: khairul4102.bd@gmail.com</title>
+<defs>
+  <linearGradient id="o-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0A0E1A"/><stop offset="1" stop-color="#0F172A"/>
+  </linearGradient>
+  <linearGradient id="o-border" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#A78BFA" stop-opacity=".35"/>
+    <stop offset="1" stop-color="#F472B6" stop-opacity=".55"/>
+  </linearGradient>
+  <linearGradient id="o-text" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+    <stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1 0;0 0" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <pattern id="o-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+  </pattern>
+  <clipPath id="o-clip"><rect width="1200" height="280" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#o-clip)"><rect width="1200" height="280" fill="url(#o-bg)"/><rect width="1200" height="280" fill="url(#o-grid)"/><path d="M0 210 Q150 196 300 210 T600 210 T900 210 T1200 210 T1500 210 T1800 210 T2100 210 T2400 210 V280 H0Z" fill="#22D3EE" fill-opacity="0.18"><animateTransform attributeName="transform" type="translate" values="0 0;-600 0" dur="9s" repeatCount="indefinite"/></path><path d="M0 228 Q150 210 300 228 T600 228 T900 228 T1200 228 T1500 228 T1800 228 T2100 228 T2400 228 V280 H0Z" fill="#A78BFA" fill-opacity="0.16"><animateTransform attributeName="transform" type="translate" values="0 0;-600 0" dur="12s" repeatCount="indefinite"/></path><path d="M0 246 Q150 234 300 246 T600 246 T900 246 T1200 246 T1500 246 T1800 246 T2100 246 T2400 246 V280 H0Z" fill="#F472B6" fill-opacity="0.14"><animateTransform attributeName="transform" type="translate" values="0 0;-600 0" dur="15s" repeatCount="indefinite"/></path></g>
+<rect x=".5" y=".5" width="1199" height="279" rx="20" fill="none" stroke="url(#o-border)"/>
+<text x="600" y="96" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="800" fill="url(#o-text)">Let's build something real.</text>
+<text x="600" y="136" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#94A3B8">SaaS · E-commerce · Dashboards · Wix Apps &amp; Plugins · APIs — from idea to production</text>
+<text x="600" y="176" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" fill="#22D3EE">khairul4102.bd@gmail.com</text>
+</svg>
