@@ -1,0 +1,41 @@
+name: Profile stats + snake
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"   # every 6 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate stats cards (self-hosted, themed)
+        run: python3 tools/stats.py --user "${{ github.repository_owner }}" --out dist
+        env:
+          # Optional: add a STATS_TOKEN secret (classic PAT, read:user) to include private contributions.
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#FF8159&color_dots=#ebedf0,#ffd9cc,#ffb49c,#ff9673,#FF8159
+            dist/snake-dark.svg?palette=github-dark&color_snake=#FFFFFF&color_dots=#141414,#3d1f16,#7a3a26,#c25d3f,#FF8159
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
